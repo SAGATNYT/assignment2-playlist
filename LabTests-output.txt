@@ -1,0 +1,26 @@
+PASS: artist stores name
+PASS: artist active after debut
+PASS: song duration is 3:05
+PASS: play increments plays
+PASS: year 1900 is accepted
+PASS: year 2026 is accepted
+PASS: capacity lower boundary becomes 1
+PASS: invalid artist values become unknown
+PASS: invalid song values become unknown
+PASS: unknown debut year is never active
+PASS: add accepts song
+PASS: same object cannot be added twice
+PASS: null cannot be added
+PASS: add second song
+PASS: full playlist rejects another song
+PASS: moveUp swaps songs
+PASS: getSongs returns a separate array
+PASS: remove closes the gap
+PASS: invalid index returns null
+PASS: like before play fails
+PASS: one like per play succeeds
+PASS: second like for same play fails
+PASS: like rate is 1.0
+
+Passed: 23
+Failed: 0
